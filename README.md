@@ -99,4 +99,4 @@ npm run dev:h5
 
 This project is licensed under the [MIT License](./LICENSE).
 
-本项目基于 [MIT License](./LICENSE) 开源。
+本项目开源基于 [MIT License](./LICENSE)。
