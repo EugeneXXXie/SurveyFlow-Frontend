@@ -1,0 +1,81 @@
+// pages/result/result.scss
+.result-page {
+  max-width: 750rpx;
+  margin: 0 auto;
+  padding: 40rpx;
+  background-color: #f9f9f9;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.1);
+
+  .score-section {
+    background: #fff;
+    border: 2rpx solid #ddd;
+    border-radius: 8rpx;
+    padding: 30rpx;
+    margin-bottom: 40rpx;
+
+    .score-item {
+      font-size: 32rpx;
+      color: #555;
+      margin-bottom: 20rpx;
+    }
+
+    .result-text {
+      font-size: 34rpx;
+      font-weight: bold;
+      color: #e74c3c; // 保持醒目红色，与 index.scss 的 #555 对比突出
+      margin-top: 20rpx;
+    }
+  }
+
+  .continue-btn {
+    width: 100%;
+    font-size: 32rpx;
+    margin: 40rpx 0;
+  }
+
+  .form-section {
+    background: #fff;
+    border: 2rpx solid #ddd;
+    border-radius: 8rpx;
+    padding: 30rpx;
+
+    .nut-form-item {
+      margin-bottom: 40rpx;
+
+      .nut-form-item__label {
+        font-size: 32rpx;
+        color: #555;
+        width: 180rpx; // 比 index.scss 稍宽，适应标签文字较多的情况
+      }
+
+      .nut-input {
+        border: 2rpx solid #ddd;
+        border-radius: 8rpx;
+        padding: 16rpx;
+        font-size: 32rpx;
+        background-color: #fff;
+      }
+
+      .nut-radio-group {
+        display: flex;
+        flex-direction: row;
+
+        .nut-radio {
+          margin-right: 30rpx;
+
+          .nut-radio__label {
+            font-size: 32rpx;
+            color: #555;
+          }
+        }
+      }
+    }
+
+    .submit-btn {
+      width: 100%;
+      font-size: 32rpx;
+      margin-top: 20rpx;
+    }
+  }
+}
